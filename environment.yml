@@ -7,3 +7,4 @@ dependencies:
  - matplotlib=3.11.2
  - statsforecast=2.1.1
  - ruff=0.17.4
+ - conformalforecast=0.1.0
