@@ -1,10 +1,11 @@
 name: forecasting_internship
-channels: 
+channels:
  - conda-forge
-dependencies: 
+dependencies:
  - python=3.14.10
- - pandas=3.1.0
+ - pandas=2.3.3
  - matplotlib=3.11.2
- - statsforecast=2.1.1
  - ruff=0.17.4
- - conformalforecast=0.1.0
+ - pip
+ - pip:
+   - statsforecast==2.1.1
