@@ -30,6 +30,15 @@ The project uses daily ambulance response counts from 2013 to 2019, from the [or
 data/Daily_Responses_5_Years_2019_full.csv
 ```
 
+## Environment
+
+A conda environment is provided. You can install and activate it by running:
+
+```
+conda env create --file=environment.yml
+conda activate forecasting_internship
+```
+
 ## Funding
 
 The internship is funded by the [NIHR Exeter Biomedical Research Centre](https://www.exeterbrc.nihr.ac.uk/).
